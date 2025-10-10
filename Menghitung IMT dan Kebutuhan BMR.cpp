@@ -7,7 +7,7 @@ int main() {
     char ulang;
 
     do{
-        cout << "\n Mengukur IMT & Kalori Untuk Rekomendasi Kesehatan \n";
+        cout << "~~ Mengukur IMT & Kalori Untuk Rekomendasi Kesehatan ~~";
         cout << "HASIL DARI REKOMENDASI KSLORI HARIAN INI HANYA SEKEDAR PERKIRAAN";
         cout << " KONSULTASIKAN KE AHLI GIZI UNTUK REKOMENDASI YANG PASTI!";
         cout << "Masukkan berat badan (kg) : ";
@@ -56,7 +56,24 @@ int main() {
             case 5: faktorAktivitas = 1.9; break;
             default: faktorAktivitas = 1.2; break;
         }
+        
     kalori = bmr*faktorAktivitas;
         cout << "Kebutuhan Kalori Harian Anda: " << kalori << "kkal\n";
+
+        cout << "\nRekomendasi: ";
+        if (imt < 18,5) {
+            cout << "Anda kekurangan berat badan. Tambahkan asupan kalori, perbanyak makanan bergizi";
+        } else if (imt < 25){
+            cout << "Berat badan anda normal. Pertahankan pola makan sehat dan olahraga teratur.\n";
+        } else if (imt < <30) {
+            cout << "Anda mengalami kelebihan berat badan. Kurangi asupan kalori (sekitar 300-500 kka)";
+        } else {
+            cout << "Anda obesitas. Disarankan konsultasi ke ahli gizi, kurangi kalori lebih banyak";
+
+            cout << "\nApakah ingin menghitung lagi? (y/n): ";
+            cin >> ulang;
+        } while (ulang == 'y' || ulang == 'Y');
+        cout << "Terima kasih sudah menggunakan program ini!";
+        
     return 0;
 }

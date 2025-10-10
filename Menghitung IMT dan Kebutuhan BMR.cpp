@@ -16,7 +16,7 @@ int main() {
         cin >> tinggi;
         cout << "Masukkan umur (tahun) : ";
         cin >> umur;
-        cout << "Jenis kelamin (L = pria, P = wanita) : ";
+        cout << "Jenis kelamin (1 = pria, 2 = wanita) : ";
         cin >> gender;
 
         double tinggiMeter = tinggi / 100.0;
@@ -33,7 +33,7 @@ int main() {
             cout << "Kategori: Obesitas\n";
         }
         
-        if (gender == L) {
+        if (gender == 1) {
             bmr = 10 * berat + 6.25 * tinggi - 5 * umur + 5;
         } else {
             bmr = 10 * berat + 6.25 * tinggi - 5 * umur - 161;
@@ -65,15 +65,15 @@ int main() {
             cout << "Anda kekurangan berat badan. Tambahkan asupan kalori, perbanyak makanan bergizi";
         } else if (imt < 25){
             cout << "Berat badan anda normal. Pertahankan pola makan sehat dan olahraga teratur.\n";
-        } else if (imt < <30) {
+        } else if (imt < 30) {
             cout << "Anda mengalami kelebihan berat badan. Kurangi asupan kalori (sekitar 300-500 kka)";
         } else {
             cout << "Anda obesitas. Disarankan konsultasi ke ahli gizi, kurangi kalori lebih banyak";
 
             cout << "\nApakah ingin menghitung lagi? (y/n): ";
             cin >> ulang;
-        } while (ulang == 'y' || ulang == 'Y');
-        cout << "Terima kasih sudah menggunakan program ini!";
+        } while  (ulang == 'y' || ulang == 'Y') ;
         
+        cout << "Terima kasih sudah menggunakan program ini!";
     return 0;
 }

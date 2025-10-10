@@ -7,9 +7,9 @@ int main() {
     char ulang;
 
     do{
-        cout << "~~ Mengukur IMT & Kalori Untuk Rekomendasi Kesehatan ~~";
-        cout << "HASIL DARI REKOMENDASI KSLORI HARIAN INI HANYA SEKEDAR PERKIRAAN";
-        cout << " KONSULTASIKAN KE AHLI GIZI UNTUK REKOMENDASI YANG PASTI!";
+        cout << "~~ Mengukur IMT & Kalori Untuk Rekomendasi Kesehatan ~~\n";
+        cout << "HASIL DARI REKOMENDASI KSLORI HARIAN INI HANYA SEKEDAR PERKIRAAN\n";
+        cout << "KONSULTASIKAN KE AHLI GIZI UNTUK REKOMENDASI YANG PASTI!\n";
         cout << "Masukkan berat badan (kg) : ";
         cin >> berat;
         cout << "Masukkan tinggi badan (cm): ";
@@ -72,8 +72,9 @@ int main() {
 
             cout << "\nApakah ingin menghitung lagi? (y/n): ";
             cin >> ulang;
-        } while  (ulang == 'y' || ulang == 'Y') ;
-        
-        cout << "Terima kasih sudah menggunakan program ini!";
+        } 
+    }while  (ulang == 'y' || ulang == 'Y')
+        cout << "\nTerima kasih sudah menggunakan program ini!";
+    
     return 0;
 }

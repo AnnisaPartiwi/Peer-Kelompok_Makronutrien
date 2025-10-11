@@ -13,7 +13,7 @@ int main() {
         cout << "KONSULTASIKAN KE AHLI GIZI UNTUK REKOMENDASI YANG PASTI!\n\n";
         cout << "Masukkan berat badan (kg) : ";
         cin >> berat;
-        cout << "Masukkan tinggi badan (cm): ";
+        cout << "Masukkan tinggi badan (cm) : ";
         cin >> tinggi;
         cout << "Masukkan umur (tahun) : ";
         cin >> umur;

@@ -34,9 +34,12 @@ int main() {
             cout << "Kategori: Obesitas\n";
         }
         
-        if (gender == L) {
+        if (gender == 'L' || gender == 'l') {
             bmr = 10 * berat + 6.25 * tinggi - 5 * umur + 5;
-        } else {
+        } else if(gender == 'P' || gender == 'p'){
+            bmr = 10 * berat + 6.25 * tinggi - 5 * umur - 161;
+        }else{
+            cout << "Tidak Dikenali. Default: Wanita (P)\n";
             bmr = 10 * berat + 6.25 * tinggi - 5 * umur - 161;
         }
     cout << "\n Pilih tingkat aktivitas:\n";

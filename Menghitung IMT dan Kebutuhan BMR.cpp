@@ -3,13 +3,13 @@ using namespace std;
 
 int main() {
     double berat, tinggi, imt, bmr, kalori;
-    int umur, gender, aktivitas;
-    char ulang;
+    int umur, aktivitas;
+    char ulang, gender;
 
     do{
         cout << "~~ Welcome to Makronutrien Project ! ~~\n\n";
         cout << "~~ Mengukur IMT & Kalori Untuk Rekomendasi Kesehatan ~~\n\n";
-        cout << "HASIL DARI REKOMENDASI KSLORI HARIAN INI HANYA SEKEDAR PERKIRAAN\n";
+        cout << "HASIL DARI REKOMENDASI KALORI HARIAN INI HANYA SEKEDAR PERKIRAAN\n";
         cout << "KONSULTASIKAN KE AHLI GIZI UNTUK REKOMENDASI YANG PASTI!\n\n";
         cout << "Masukkan berat badan (kg) : ";
         cin >> berat;
@@ -34,7 +34,7 @@ int main() {
             cout << "Kategori: Obesitas\n";
         }
         
-        if (gender == 1) {
+        if (gender == L) {
             bmr = 10 * berat + 6.25 * tinggi - 5 * umur + 5;
         } else {
             bmr = 10 * berat + 6.25 * tinggi - 5 * umur - 161;

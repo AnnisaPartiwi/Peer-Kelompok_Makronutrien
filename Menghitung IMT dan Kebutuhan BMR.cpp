@@ -61,7 +61,7 @@ int main() {
         cout << "Kebutuhan Kalori Harian Anda: " << kalori << "kkal\n";
 
         cout << "\nRekomendasi: ";
-        if (imt < 18,5) {
+        if (imt < 18.5) {
             cout << "Anda kekurangan berat badan. Tambahkan asupan kalori, perbanyak makanan bergizi";
         } else if (imt < 25){
             cout << "Berat badan anda normal. Pertahankan pola makan sehat dan olahraga teratur.\n";
@@ -69,10 +69,11 @@ int main() {
             cout << "Anda mengalami kelebihan berat badan. Kurangi asupan kalori (sekitar 300-500 kka)";
         } else {
             cout << "Anda obesitas. Disarankan konsultasi ke ahli gizi, kurangi kalori lebih banyak";
-
-            cout << "\nApakah ingin menghitung lagi? (y/n): ";
-            cin >> ulang;
         } 
+        
+        cout << "\nApakah ingin menghitung lagi? (y/n): ";
+            cin >> ulang;
+        
     }while  (ulang == 'y' || ulang == 'Y');
         cout << "\nTerima kasih sudah menggunakan program ini!";
     

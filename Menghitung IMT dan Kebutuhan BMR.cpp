@@ -43,11 +43,11 @@ int main() {
             bmr = 10 * berat + 6.25 * tinggi - 5 * umur - 161;
         }
     cout << "\n Pilih tingkat aktivitas:\n";
-        cout << "1. Sangat ringan (jarang/tidak pernah olaharaga)\n";
-        cout << "2. Ringan (1-3 kali/minggu)\n";
-        cout << "3. Sedang (3-5 kali/minggu)\n";
-        cout << "4. Berat (6-7 kali/minggu)\n";
-        cout << "5. Sangat berat (2 kali latihan/hari)\n";
+        cout << "1. Sangat ringan (Hampir tidak beraktivitas, seperti duduk seharian)\n";
+        cout << "2. Ringan (Aktivitas ringan 1–3 kali/minggu, seperti jalan santai)\n";
+        cout << "3. Sedang (Aktivitas ringan 3–5 kali/minggu, seperti bersepada atau lari pagi)\n";
+        cout << "4. Berat (Aktivitas berat setiap hari, seperti Olahraga berat atau latihan intensif)\n";
+        cout << "5. Sangat berat (Aktivitas sangat berat 1-2 kali/hari, seperti Atlet atau pekerja lapangan berat)\n";
         cout << "Pilihan: ";
             cin >> aktivitas;
 

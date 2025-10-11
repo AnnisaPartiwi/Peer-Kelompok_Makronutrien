@@ -7,16 +7,17 @@ int main() {
     char ulang;
 
     do{
-        cout << "~~ Mengukur IMT & Kalori Untuk Rekomendasi Kesehatan ~~\n";
+        cout << "~~ Welcome to Makronutrien Project ! ~~\n\n";
+        cout << "~~ Mengukur IMT & Kalori Untuk Rekomendasi Kesehatan ~~\n\n";
         cout << "HASIL DARI REKOMENDASI KSLORI HARIAN INI HANYA SEKEDAR PERKIRAAN\n";
-        cout << "KONSULTASIKAN KE AHLI GIZI UNTUK REKOMENDASI YANG PASTI!\n";
+        cout << "KONSULTASIKAN KE AHLI GIZI UNTUK REKOMENDASI YANG PASTI!\n\n";
         cout << "Masukkan berat badan (kg) : ";
         cin >> berat;
         cout << "Masukkan tinggi badan (cm): ";
         cin >> tinggi;
         cout << "Masukkan umur (tahun) : ";
         cin >> umur;
-        cout << "Jenis kelamin (1 = pria, 2 = wanita) : ";
+        cout << "Jenis kelamin (L = pria, P = wanita) : ";
         cin >> gender;
 
         double tinggiMeter = tinggi / 100.0;

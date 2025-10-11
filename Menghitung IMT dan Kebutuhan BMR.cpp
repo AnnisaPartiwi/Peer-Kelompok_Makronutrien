@@ -73,7 +73,7 @@ int main() {
             cout << "\nApakah ingin menghitung lagi? (y/n): ";
             cin >> ulang;
         } 
-    }while  (ulang == 'y' || ulang == 'Y')
+    }while  (ulang == 'y' || ulang == 'Y');
         cout << "\nTerima kasih sudah menggunakan program ini!";
     
     return 0;
